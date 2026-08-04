@@ -1,5 +1,12 @@
 import React from 'react';
 
+// Helper function to format seconds into mm:ss format
+const formatTime = (seconds) => {
+  if (isNaN(seconds) || seconds === null || seconds === undefined) return '0:00';
+  const mins = Math.floor(seconds / 60);
+  const secs = Math.floor(seconds % 60);
+  return `${mins}:${secs < 10 ? '0' : ''}${secs}`;
+};
 
 export default function Player({
   audioRef,
@@ -98,7 +105,7 @@ export default function Player({
 
             <div className="flex items-center gap-2 w-full">
               <span className="text-[11px] text-gray-400 tabular-nums">
-                {formatTime ? formatTime(currentTime) : currentTime}
+                {formatTime(currentTime)}
               </span>
               <input
                 type="range"
@@ -112,12 +119,12 @@ export default function Player({
                 aria-label="Seek"
               />
               <span className="text-[11px] text-gray-400 tabular-nums">
-                {formatTime ? formatTime(duration) : duration}
+                {formatTime(duration)}
               </span>
             </div>
           </div>
 
-          <div className="hidden md:flex items-center justify-end gap-2">
+          <div className="hidden md:flex items-center justify-end gap-2 min-w-50">
             <svg viewBox="0 0 24 24" className="w-4 h-4 text-gray-400" fill="currentColor">
               <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z" />
             </svg>
