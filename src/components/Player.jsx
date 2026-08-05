@@ -1,11 +1,11 @@
 import React from 'react';
 
-// Helper function to format seconds into mm:ss format
-const formatTime = (seconds) => {
-  if (isNaN(seconds) || seconds === null || seconds === undefined) return '0:00';
-  const mins = Math.floor(seconds / 60);
-  const secs = Math.floor(seconds % 60);
-  return `${mins}:${secs < 10 ? '0' : ''}${secs}`;
+// Helper function to format seconds into mm:ss
+const formatTime = (timeInSeconds) => {
+  if (isNaN(timeInSeconds) || timeInSeconds === null) return "0:00";
+  const minutes = Math.floor(timeInSeconds / 60);
+  const seconds = Math.floor(timeInSeconds % 60);
+  return `${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
 };
 
 export default function Player({
@@ -37,6 +37,7 @@ export default function Player({
       <div className="fixed bottom-0 left-0 right-0 z-50 bg-[#07090e]/95 backdrop-blur-md border-t border-white/10 text-white">
         <div className="max-w-7xl mx-auto px-4 md:px-6 py-3 grid grid-cols-[1fr_auto_1fr] items-center gap-4">
           
+          {/* Left: Track Info */}
           <div className="flex items-center gap-3 min-w-0">
             <div
               className="w-11 h-11 rounded-lg shrink-0 grid place-items-center bg-white/10 border border-white/10 overflow-hidden"
@@ -64,7 +65,8 @@ export default function Player({
             </button>
           </div>
 
-          <div className="flex flex-col items-center gap-1.5 min-w-[200px]">
+          {/* Center: Playback Controls & Seekbar */}
+          <div className="flex flex-col items-center gap-1.5 min-w-50">
             <div className="flex items-center gap-3">
               <button
                 onClick={onPrev}
@@ -124,6 +126,7 @@ export default function Player({
             </div>
           </div>
 
+          {/* Right: Volume Control */}
           <div className="hidden md:flex items-center justify-end gap-2 min-w-50">
             <svg viewBox="0 0 24 24" className="w-4 h-4 text-gray-400" fill="currentColor">
               <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z" />

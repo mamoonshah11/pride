@@ -10,28 +10,28 @@ export const FooterSection = () => {
 
   return (
     <footer className="w-full bg-[#07090e] text-white pt-12 pb-10 px-4 sm:px-8 font-['Inter',sans-serif]">
-      <div className="max-w-[1520px] mx-auto space-y-16">
+      <div className="max-w-380uto space-y-16">
         
        
         <div 
-          className="w-full rounded-[32px] px-6 sm:px-12 md:px-20 lg:px-[138px] py-12 lg:py-[80px] border border-white/10 relative overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-10 shadow-2xl opacity-100"
+          className="w-full rounded-4xl px-6 sm:px-12 md:px-20 lg:px-34.5 py-12 lg:py-20 border border-white/10 relative overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-10 shadow-2xl opacity-100"
           style={{
             background: 'linear-gradient(180deg, #892066 0%, rgba(137, 32, 102, 0) 100%)'
           }}
         >
           
-          <div className="w-full lg:max-w-[500px] space-y-6 z-10">
+          <div className="w-full lg:max-w-125 space-y-6 z-10">
             <h2 className="text-4xl sm:text-5xl lg:text-[56px] font-extrabold tracking-tight leading-[1.1] text-white">
               Don’t Miss A <br />
               Beat!
             </h2>
 
-            <p className="text-xs sm:text-sm text-gray-300 leading-relaxed max-w-[460px]">
+            <p className="text-xs sm:text-sm text-gray-300 leading-relaxed max-w-115">
               Don’t miss out on the latest music news, exclusive offers and promotions, and new releases by signing up for our newsletter. Stay in the loop with the freshest music and be the first to know about upcoming events, artist spotlights, and more. Sign up now and never miss a beat!
             </p>
 
            
-            <form onSubmit={handleSubscribe} className="pt-4 flex items-center gap-4 max-w-[420px]">
+            <form onSubmit={handleSubscribe} className="pt-4 flex items-center gap-4 max-w-105">
               <div className="relative flex-1">
                 <input
                   type="email"
@@ -45,7 +45,7 @@ export const FooterSection = () => {
 
               <button
                 type="submit"
-                className="w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 border border-white/30 flex items-center justify-center transition backdrop-blur-md cursor-pointer group shadow-lg flex-shrink-0"
+                className="w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 border border-white/30 flex items-center justify-center transition backdrop-blur-md cursor-pointer group shadow-lg shrink-0"
               >
                 <svg className="w-5 h-5 text-white group-hover:scale-110 transition -rotate-45 translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="1.8">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
@@ -55,7 +55,7 @@ export const FooterSection = () => {
           </div>
 
          
-          <div className="w-full lg:w-[480px] h-[280px] sm:h-[340px] rounded-[24px] bg-black/20 border border-white/10 backdrop-blur-md flex items-center justify-center relative overflow-hidden z-10 shadow-inner">
+          <div className="w-full lg:w-120 h-70 sm:h-85 rounded-3xl bg-black/20 border border-white/10 backdrop-blur-md flex items-center justify-center relative overflow-hidden z-10 shadow-inner">
             <svg className="w-20 h-20 text-white/30 stroke-[1.2]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <rect x="3" y="3" width="18" height="18" rx="3" ry="3" />
               <circle cx="8.5" cy="8.5" r="1.5" />

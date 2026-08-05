@@ -21,6 +21,7 @@ export const TrendingArtists = () => {
   return (
     <section className="w-full bg-[#07090e] text-white py-16 px-4 sm:px-8 max-w-7xl mx-auto space-y-28 font-['Inter',sans-serif]">
       
+      {/* ================= TRENDING ARTISTS GRID ================= */}
       <div className="space-y-12 text-center">
         <div className="space-y-3">
           <h2 className="text-4xl sm:text-5xl font-bold tracking-tight">Trending Artists</h2>
@@ -63,6 +64,7 @@ export const TrendingArtists = () => {
         </div>
       </div>
 
+      {/* ================= ARTIST SPOTLIGHT (FULL OVERLAP DESIGN) ================= */}
       <div className="relative w-full rounded-3xl bg-[#000000] p-6 lg:p-12 overflow-hidden border border-white/5">
         
         <div className="absolute left-[-5%] top-[20%] w-[500px] h-[500px] bg-[#892066]/30 rounded-full blur-[150px] pointer-events-none z-0" />
