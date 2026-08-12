@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 
-import LandingHero from './components/LandingHero';
+// Exact match with your VS Code Explorer casing
+import LandingHero from './components/landinghero'; 
 import FooterSection from './components/FooterSection';
-
- import Player from './components/Player';
+import Player from './components/Player';
 import TrendingArtists from './components/TrendingArtists';
 
 export default function App() {
@@ -15,13 +15,9 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#07090e] text-white">
-     
       <LandingHero />
-
-      
       <TrendingArtists />
-
-      <Player /> 
+      <Player currentSong={currentSong} /> 
       <FooterSection />
     </div>
   );
