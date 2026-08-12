@@ -18,20 +18,20 @@ export const LandingHero = () => {
   return (
     <div className="w-full bg-[#000000] text-white min-h-screen relative overflow-hidden font-['Inter',sans-serif]">
 
-      {/* Background Ambient Glows */}
+    
       <div className="absolute top-50 left-37.5 w-125 h-125 bg-[#892066]/20 rounded-full blur-[140px] pointer-events-none" />
       <div className="absolute top-25 right-25 w-150 h-150 bg-[#18457C]/20 rounded-full blur-[160px] pointer-events-none" />
 
-      {/* ================= 1. NAVBAR ================= */}
+    
       <header className="pt-6 px-4 sm:px-8 max-w-[1696px] mx-auto relative z-50">
         <nav className="w-full min-h-20 md:h-22.5 bg-[#424345]/20 border border-white/10 rounded-3xl py-3 px-6 md:px-10 flex items-center justify-between gap-4 backdrop-blur-md">
           
-          {/* Logo */}
+          
           <div className="flex items-center shrink-0">
             <Logo />
           </div>
 
-          {/* Nav Links */}
+          
           <div className="hidden md:flex items-center justify-center gap-8 text-sm font-medium text-[#B9B9B9] flex-1">
             <a href="#home" className="text-white font-semibold hover:text-white transition-colors">Home</a>
             <a href="#new" className="hover:text-white transition-colors">New arrivals</a>
@@ -39,7 +39,7 @@ export const LandingHero = () => {
             <a href="#pricing" className="hover:text-white transition-colors">Pricing</a>
           </div>
 
-          {/* Action Buttons */}
+        
           <div className="flex items-center gap-4 shrink-0">
             <button className="text-xs sm:text-sm font-medium text-[#B9B9B9] hover:text-white transition-colors cursor-pointer">
               Log in
@@ -52,7 +52,7 @@ export const LandingHero = () => {
         </nav>
       </header>
 
-      {/* ================= 2. MAIN HERO SECTION ================= */}
+    
       <section className="max-w-[1696px] mx-auto px-6 md:px-28 md:pt-25 pb-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
         <div className="lg:col-span-7 space-y-8 max-w-222">
           <h1 className="text-5xl sm:text-7xl lg:text-[84px] font-extrabold tracking-tight leading-[1.05]">
@@ -86,7 +86,7 @@ export const LandingHero = () => {
         </div>
       </section>
 
-      {/* ================= 3. HOTTEST TRACKS SECTION ================= */}
+     
       <section className="max-w-380 mx-auto px-6 pt-12 pb-20 text-center relative z-10 space-y-16">
         <div className="space-y-4 max-w-5xl mx-auto">
           <h2 
@@ -145,7 +145,7 @@ export const LandingHero = () => {
         </div>
       </section>
 
-      {/* ================= 4. EXPLORE ENDLESS LIBRARIES ================= */}
+   
       <section className="max-w-380 mx-auto px-6 pt-16 pb-32 relative z-10 flex flex-col justify-between gap-12 md:gap-20">
         
         <div className="w-full flex flex-col md:flex-row items-start md:items-end justify-between gap-6">

@@ -21,7 +21,7 @@ export const TrendingArtists = () => {
   return (
     <section className="w-full bg-[#07090e] text-white py-16 px-4 sm:px-8 max-w-7xl mx-auto space-y-28 font-['Inter',sans-serif]">
       
-      {/* ================= TRENDING ARTISTS GRID ================= */}
+     
       <div className="space-y-12 text-center">
         <div className="space-y-3">
           <h2 className="text-4xl sm:text-5xl font-bold tracking-tight">Trending Artists</h2>
@@ -64,15 +64,15 @@ export const TrendingArtists = () => {
         </div>
       </div>
 
-      {/* ================= ARTIST SPOTLIGHT (FULL OVERLAP DESIGN) ================= */}
+      
       <div className="relative w-full rounded-3xl bg-[#000000] p-6 lg:p-12 overflow-hidden border border-white/5">
         
-        <div className="absolute left-[-5%] top-[20%] w-[500px] h-[500px] bg-[#892066]/30 rounded-full blur-[150px] pointer-events-none z-0" />
-        <div className="absolute right-[-5%] bottom-[10%] w-[450px] h-[450px] bg-[#18457C]/20 rounded-full blur-[140px] pointer-events-none z-0" />
+        <div className="absolute left-[-5%] top-[20%] w-125 h-125 bg-[#892066]/30 rounded-full blur-[150px] pointer-events-none z-0" />
+        <div className="absolute right-[-5%] bottom-[10%] w-112.5 h-112.5 bg-[#18457C]/20 rounded-full blur-[140px] pointer-events-none z-0" />
 
-        <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between min-h-[720px] max-w-[1150px] mx-auto py-8">
+        <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between min-h-180 max-w-287.5 mx-auto py-8">
           
-          <div className="w-full lg:w-[420px] space-y-5 relative z-30 mb-8 lg:mb-0 lg:-mr-36">
+          <div className="w-full lg:w-105 space-y-5 relative z-30 mb-8 lg:mb-0 lg:-mr-36">
             <span className="text-xs uppercase tracking-widest text-[#B9B9B9] font-medium">
               Only on Pride
             </span>
@@ -87,13 +87,13 @@ export const TrendingArtists = () => {
               Rose
             </h1>
 
-            <p className="text-xs sm:text-sm text-[#B9B9B9] max-w-[340px] leading-relaxed pt-1">
+            <p className="text-xs sm:text-sm text-[#B9B9B9] max-w-85 leading-relaxed pt-1">
               Aria Van Rose is a rising star in the music industry captivating audiences with her powerful vocals and emotive performances.
             </p>
           </div>
 
-          <div className="w-full lg:w-[500px] h-[580px] lg:h-[720px] rounded-[24px] bg-[#FFFFFF08] border border-white/10 backdrop-blur-xl relative flex items-center justify-center overflow-hidden z-10 shadow-2xl my-6 lg:my-0">
-            <div className="absolute inset-0 bg-gradient-to-tr from-[#892066]/20 via-transparent to-[#18457C]/20 pointer-events-none" />
+          <div className="w-full lg:w-125 h-145 lg:h-180 rounded-3xl bg-[#FFFFFF08] border border-white/10 backdrop-blur-xl relative flex items-center justify-center overflow-hidden z-10 shadow-2xl my-6 lg:my-0">
+            <div className="absolute inset-0 bg-linear-to-tr from-[#892066]/20 via-transparent to-[#18457C]/20 pointer-events-none" />
             
             <svg className="w-24 h-24 text-white/35 stroke-[1.2] relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <rect x="3" y="3" width="18" height="18" rx="3" ry="3" />
@@ -103,7 +103,7 @@ export const TrendingArtists = () => {
           </div>
 
           <div 
-            className="w-full lg:w-[380px] rounded-[24px] p-6 lg:p-8 flex flex-col justify-between gap-6 backdrop-blur-2xl border border-white/10 shadow-2xl relative z-20 lg:-ml-28 lg:mt-24"
+            className="w-full lg:w-95 rounded-3xl p-6 lg:p-8 flex flex-col justify-between gap-6 backdrop-blur-2xl border border-white/10 shadow-2xl relative z-20 lg:-ml-28 lg:mt-24"
             style={{
               background: '#FFFFFF08',
             }}
@@ -122,7 +122,7 @@ export const TrendingArtists = () => {
                   className="flex items-center justify-between p-2 rounded-xl hover:bg-white/5 transition duration-200 group cursor-pointer"
                 >
                   <div className="flex items-center gap-3">
-                    <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${song.color} shadow-md flex-shrink-0 flex items-center justify-center`}>
+                    <div className={`w-10 h-10 rounded-xl bg-linear-to-br ${song.color} shadow-md shrink-0 flex items-center justify-center`}>
                       <svg className="w-4 h-4 text-white/50" fill="currentColor" viewBox="0 0 24 24">
                         <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
                       </svg>

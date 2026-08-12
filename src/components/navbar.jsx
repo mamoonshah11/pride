@@ -6,12 +6,12 @@ export default function Navbar() {
     <header className="w-full bg-[#07090e] border-b border-white/10 text-white sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 md:px-6 h-16 flex items-center justify-between gap-4">
         
-        {/* Left: Custom Pill Logo */}
+      
         <div className="flex items-center shrink-0">
           <Logo />
         </div>
 
-        {/* Center: Desktop Navigation Links */}
+       
         <nav className="hidden md:flex items-center gap-8 text-sm font-medium whitespace-nowrap">
           <a href="#" className="text-white hover:text-pink-500 transition-colors">
             Home
@@ -27,7 +27,7 @@ export default function Navbar() {
           </a>
         </nav>
 
-        {/* Right: Auth Buttons */}
+       
         <div className="flex items-center gap-4 shrink-0 whitespace-nowrap">
           <button className="text-sm text-gray-300 hover:text-white transition-colors cursor-pointer">
             Log in
