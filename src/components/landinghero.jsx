@@ -1,5 +1,5 @@
 import React from 'react';
-import Logo from './Logo';
+import Logo from './logo';
 
 const featuredTracks = [
   { id: '1', title: 'Sense', artist: 'Mark Band', listens: '136K Listens' },
